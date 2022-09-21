@@ -1,8 +1,7 @@
 ## Minutes
 
-- 2nd meeting
-- Review [Spin-up Game Manual](https://kb.roboticseducation.org/hc/en-us/articles/4460491163799-Game-Manual-for-VRC-Teams)
-- Watch more competitions
+- Reviewed [Spin-up Game Manual](https://kb.roboticseducation.org/hc/en-us/articles/4460491163799-Game-Manual-for-VRC-Teams)
+- Watched more competitions
 
 ## Homework
 
@@ -19,7 +18,9 @@
     - How to shoot discs into the goal
   - Be ready to present to the group on why this strategy is good, and how you might build it in real life.
 
+## Next meeting
 
+1-2:30pm at 783 Franklin Street
 
 
 
