@@ -1,1 +1,1 @@
-See DiscoShooter
+See [DiscoShooter](DiscoShooter)
