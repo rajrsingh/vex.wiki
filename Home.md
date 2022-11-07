@@ -3,7 +3,7 @@
 ## Projects
 
 - [Building Disco](BuildingDisco)
-- [Disco Shooter](Disco Shooter)
+- [Disco Shooter](DiscoShooter)
 - [End Game](EndGame)
 - [Autonomous Period](AutonomousPeriod)
 
