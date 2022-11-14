@@ -9,6 +9,7 @@ Figure out a shooting mechanism for Disco researching YouTube videos of other so
 
 ## Resources
 
+- [VEX Spin Up shooter building instructions | 17022A](https://www.youtube.com/watch?v=e__BPhiCVVY)
 - [What disc launcher are you using? on VEX forums](https://www.vexforum.com/t/what-disc-launcher-are-you-using-poll/108596)
 - [VEX Parts Catalog](https://www.vexrobotics.com/v5/products/view-all/?q=__empty__&vex_application=VRC)
 - [An Introduction to Disco: the 2022-2023 VRC Hero Bot](https://kb.vex.com/hc/en-us/articles/8415934248340-An-Introduction-to-Disco-the-2022-2023-VRC-Hero-Bot)
