@@ -3,10 +3,16 @@
 ## VEX Over Under competition (2023)
 
 - [Over Under home page](https://roboticseducation.org/vex-robotics-competition/)
+- [Game manual](https://content.vexrobotics.com/docs/23-24/vrc-overunder/VRC-Manual-2324-2.0-Release.pdf)
+
 
 ### Projects
 
 ### Meetings
+- September 29
+
+  - Try to finish parts inventory
+  - Secure an engineering notebook and appoint roles: captain, scribe, parts manager
 
 - September 22
 
